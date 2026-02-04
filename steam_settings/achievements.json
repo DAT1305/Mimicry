@@ -1,0 +1,34 @@
+[
+  {
+    "name": "ACH_WIN_ONE_GAME",
+    "displayName": "Winner",
+    "description": "Win your first game",
+    "hidden": false,
+    "icon": "achievement_images/ACH_WIN_ONE_GAME.jpg",
+    "icongray": "achievement_images/ACH_WIN_ONE_GAME_gray.jpg"
+  },
+  {
+    "name": "ACH_WIN_100_GAMES",
+    "displayName": "Champion",
+    "description": "Win 100 games",
+    "hidden": false,
+    "icon": "achievement_images/ACH_WIN_100_GAMES.jpg",
+    "icongray": "achievement_images/ACH_WIN_100_GAMES_gray.jpg"
+  },
+  {
+    "name": "ACH_TRAVEL_FAR_ACCUM",
+    "displayName": "World Traveler",
+    "description": "Travel a total of 1000 miles",
+    "hidden": false,
+    "icon": "achievement_images/ACH_TRAVEL_FAR_ACCUM.jpg",
+    "icongray": "achievement_images/ACH_TRAVEL_FAR_ACCUM_gray.jpg"
+  },
+  {
+    "name": "ACH_TRAVEL_FAR_SINGLE",
+    "displayName": "Marathon Runner",
+    "description": "Travel 100 miles in a single game",
+    "hidden": true,
+    "icon": "achievement_images/ACH_TRAVEL_FAR_SINGLE.jpg",
+    "icongray": "achievement_images/ACH_TRAVEL_FAR_SINGLE_gray.jpg"
+  }
+]

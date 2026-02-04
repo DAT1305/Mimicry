@@ -1,0 +1,3 @@
+H:/steamui/DepotDownloaderMod/SpacewarWrapper/build/CMakeFiles/SpacewarWrapper.dir
+H:/steamui/DepotDownloaderMod/SpacewarWrapper/build/CMakeFiles/edit_cache.dir
+H:/steamui/DepotDownloaderMod/SpacewarWrapper/build/CMakeFiles/rebuild_cache.dir
